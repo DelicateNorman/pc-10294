@@ -1,0 +1,2 @@
+Exact resolvent examples: 42
+Detected false commutation, missing adjoint, excessive gain: 36 42 41
